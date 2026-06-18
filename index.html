@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A～Z 英語学習</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🌟 A～Z 英語学習 🌟</h1>
+
+<div class="card">
+
+    <div id="letter">A</div>
+
+    <div id="word">Apple</div>
+
+    <div id="meaning">りんご</div>
+
+    <button onclick="speakWord()">🔊 発音</button>
+    <button onclick="prevLetter()">⬅ 前へ</button>
+    <button onclick="nextLetter()">➡ 次へ</button>
+
+</div>
+
+<div class="quiz">
+
+<h2>クイズ</h2>
+
+<p id="question">Apple の最初の文字は？</p>
+
+<input id="answer" maxlength="1">
+
+<button onclick="checkAnswer()">答える</button>
+
+<p id="result"></p>
+
+<p>得点：<span id="score">0</span></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
